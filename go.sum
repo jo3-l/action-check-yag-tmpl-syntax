@@ -13,8 +13,8 @@ github.com/google/go-github/v55 v55.0.0 h1:4pp/1tNMB9X/LuAhs5i0KQAE40NmiR/y6prLN
 github.com/google/go-github/v55 v55.0.0/go.mod h1:JLahOTA1DnXzhxEymmFF5PP2tSS9JVNj68mSZNDwskA=
 github.com/google/go-querystring v1.1.0 h1:AnCroh3fv4ZBgVIf1Iwtovgjaw/GiKJo8M8yD/fhyJ8=
 github.com/google/go-querystring v1.1.0/go.mod h1:Kcdr2DB4koayq7X8pmAG4sNG59So17icRSOU623lUBU=
-github.com/jo3-l/yagfuncdata v0.2.1 h1:LF6d8Q06da1o5k6+vH6rLFZ71U5CFXrAcnSdjdaK8FA=
-github.com/jo3-l/yagfuncdata v0.2.1/go.mod h1:VGpchDND1NdzcTmtr2hsjaO8rAGceKP0Dk1HYQ3rJoI=
+github.com/jo3-l/yagfuncdata v0.5.1 h1:7DXAV2R7DhRJsOC+xhNif9ODwnPaijGGZNPlDGsMBsg=
+github.com/jo3-l/yagfuncdata v0.5.1/go.mod h1:VGpchDND1NdzcTmtr2hsjaO8rAGceKP0Dk1HYQ3rJoI=
 golang.org/x/crypto v0.0.0-20210921155107-089bfa567519/go.mod h1:GvvjBRRGRdwPK5ydBHafDWAxML/pGHZbMvKqRZ5+Abc=
 golang.org/x/crypto v0.12.0 h1:tFM/ta59kqch6LlvYnPa0yx5a83cL2nHflFhYKvv9Yk=
 golang.org/x/crypto v0.12.0/go.mod h1:NF0Gs7EO5K4qLn+Ylc+fih8BSTeIjAP05siRnAh98yw=

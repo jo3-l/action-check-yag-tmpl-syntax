@@ -4,7 +4,7 @@ go 1.22
 
 require (
 	github.com/bmatcuk/doublestar/v4 v4.2.0
-	github.com/jo3-l/yagfuncdata v0.2.1
+	github.com/jo3-l/yagfuncdata v0.5.1
 )
 
 require (
